@@ -164,3 +164,4 @@ Add procedural walk animations to
 - check Delta Larvesta poser and scaling
 - check Delta Wooper poser and scaling
 - check Seviian Dhelmise poser and scaling
+- check Epoch Tyrunt poser and scaling
