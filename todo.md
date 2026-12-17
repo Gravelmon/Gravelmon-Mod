@@ -169,3 +169,4 @@ Add procedural walk animations to
 - check Cuddlur poser and scaling
 - check Waddlur poser and scaling
 - check Epoch Misdreavus poser and scaling
+- check Nodorran Amoonguss poser and scaling
