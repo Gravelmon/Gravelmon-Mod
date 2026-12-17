@@ -166,3 +166,4 @@ Add procedural walk animations to
 - check Seviian Dhelmise poser and scaling
 - check Epoch Tyrunt poser and scaling
 - check Hoennian Qwilfish poser and scaling
+- check Cuddlur poser and scaling
