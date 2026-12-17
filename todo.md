@@ -168,3 +168,4 @@ Add procedural walk animations to
 - check Hoennian Qwilfish poser and scaling
 - check Cuddlur poser and scaling
 - check Waddlur poser and scaling
+- check Epoch Misdreavus poser and scaling
