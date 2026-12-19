@@ -174,3 +174,4 @@ Add procedural walk animations to
 - check Epoch Impidimp poser and scaling
 - check Fabelian Impidimp poser and scaling
 - check Epochtwo Impidimp poser and scaling
+- check Varitasian Impidimp poser and scaling
