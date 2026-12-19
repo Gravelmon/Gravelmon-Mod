@@ -181,3 +181,4 @@ Add procedural walk animations to
 - check Epochtwo Totodile poser and scaling
 - check Epoch Ninetales poser and scaling
 - check Epochtwo Croconaw poser and scaling
+- check Epoch Gastly poser and scaling
