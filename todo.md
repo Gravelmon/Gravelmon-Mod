@@ -175,3 +175,4 @@ Add procedural walk animations to
 - check Fabelian Impidimp poser and scaling
 - check Epochtwo Impidimp poser and scaling
 - check Varitasian Impidimp poser and scaling
+- check Epochtwo Morgrem poser and scaling
