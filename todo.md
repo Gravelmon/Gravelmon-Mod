@@ -178,3 +178,4 @@ Add procedural walk animations to
 - check Epochtwo Morgrem poser and scaling
 - check Varitasian Morgrem poser and scaling
 - check Epoch Growlithe poser and scaling
+- check Epochtwo Totodile poser and scaling
