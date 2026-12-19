@@ -171,3 +171,4 @@ Add procedural walk animations to
 - check Epoch Misdreavus poser and scaling
 - check Nodorran Amoonguss poser and scaling
 - check Nodorran Foongus poser and scaling
+- check Epoch Impidimp poser and scaling
