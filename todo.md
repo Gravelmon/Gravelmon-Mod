@@ -176,3 +176,4 @@ Add procedural walk animations to
 - check Epochtwo Impidimp poser and scaling
 - check Varitasian Impidimp poser and scaling
 - check Epochtwo Morgrem poser and scaling
+- check Varitasian Morgrem poser and scaling
