@@ -184,3 +184,4 @@ Add procedural walk animations to
 - check Epoch Gastly poser and scaling
 - check Epoch Haunter poser and scaling
 - check Epoch Gengar poser and scaling
+- check Epoch Arcanine poser and scaling
