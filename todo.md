@@ -186,3 +186,4 @@ Add procedural walk animations to
 - check Epoch Gengar poser and scaling
 - check Epoch Arcanine poser and scaling
 - check Epoch Chingling poser and scaling
+- check X Roselia poser and scaling
