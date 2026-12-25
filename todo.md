@@ -188,3 +188,4 @@ Add procedural walk animations to
 - check Epoch Chingling poser and scaling
 - check X Roselia poser and scaling
 - check Nucleon poser and scaling
+- check Swandola poser and scaling
