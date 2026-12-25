@@ -189,3 +189,4 @@ Add procedural walk animations to
 - check X Roselia poser and scaling
 - check Nucleon poser and scaling
 - check Swandola poser and scaling
+- check Fauxmingo poser and scaling
