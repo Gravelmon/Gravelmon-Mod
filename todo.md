@@ -192,3 +192,4 @@ Add procedural walk animations to
 - check Fauxmingo poser and scaling
 - check Aromian Lugia poser and scaling
 - check Mallocolt poser and scaling
+- check Fabelian Yungoos poser and scaling
